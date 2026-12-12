@@ -12,7 +12,7 @@ import {
   ShieldCheck,
 } from "lucide-react"
 
-import GeofencingForm from "@/app/admin/geofencing/components/geofencing-form"
+import GeofencingForm from "@/app/(admin)/geofencing/components/geofencing-form"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"

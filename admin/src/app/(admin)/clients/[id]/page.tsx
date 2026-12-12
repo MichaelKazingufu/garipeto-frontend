@@ -11,7 +11,7 @@ import { useParams } from 'next/navigation'
 import { getAvatarFallback } from "@/utils/helpers"
 import ClientStasHeader from "../components/client-stats-header"
 import { ClientOrderType, GetClientType } from "@/types/apiTypes"
-import { SingleDataTable } from "@/app/admin/clients/components/single-data-table"
+import { SingleDataTable } from "@/app/(admin)/clients/components/single-data-table"
 
 interface User {
   id: number
