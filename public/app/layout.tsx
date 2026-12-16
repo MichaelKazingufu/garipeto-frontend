@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: "%s | Garipeto",
   },
   description:
-    "Avec Garipeto, choisissez votre lavage auto, votre lieu et votre créneau depuis une seule application.",
+    "GariPeto vous permet de réserver facilement un lavage automobile à domicile à Kinshasa. Choisissez votre service et profitez d’un lavage professionnel.",
   keywords: [
     "lavage auto à domicile",
     "application lavage voiture",
@@ -32,7 +32,35 @@ export const metadata: Metadata = {
     "nettoyage voiture",
     "Garipeto",
   ],
+  applicationName: 'GariPeto',
+
+  alternates: {
+    canonical: '/',
+  },
+
   icons: { icon: "/garipeto-mark.png" },
+
+  openGraph: {
+    type: 'website',
+    locale: 'fr_CD',
+    url: 'https://www.garipeto.com',
+    siteName: 'GariPeto',
+    title: 'GariPeto | Lavage automobile sans detour',
+    description:'Réservez votre lavage automobile où que vous soyez et un laveur vous y retrouve sous peu.',
+    images: [
+      {
+        url: '/garipeto-mark.png',
+        width: 1200,
+        height: 630,
+        alt: 'GariPeto - Lavage automobile',
+      },
+    ],
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({
