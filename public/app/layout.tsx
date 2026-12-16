@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     description:'Réservez votre lavage automobile où que vous soyez et un laveur vous y retrouve sous peu.',
     images: [
       {
-        url: '/garipeto-mark.png',
+        url: '/og-image.png',
         width: 1200,
         height: 630,
         alt: 'GariPeto - Lavage automobile',
